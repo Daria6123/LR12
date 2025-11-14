@@ -1,0 +1,93 @@
+body {
+   background:#f2f2f2; 
+   display:flex; 
+   flex-direction:column; 
+   align-items:center; 
+   padding:40px 20px; 
+   color:#333;
+}
+.card, .stats {
+   width:320px; 
+   margin-bottom:20px;
+}
+.card {
+   background:#fff; 
+   border-radius:12px; 
+   padding:30px 20px; 
+   text-align:center; 
+   box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+#word {
+   font-size:2rem; 
+   font-weight:bold; 
+   color:#007BFF; 
+   margin-bottom:20px;
+}
+#input, button {
+   width:95%; 
+   padding:10px; 
+   font-size:1rem; 
+   border-radius:8px; 
+   border:1px solid #ccc; 
+   margin-bottom:10px;
+}
+#check {
+   background:#28a745; 
+   color:#fff; 
+}
+#check:hover{
+   background:#218838;
+}
+.stats p{
+   margin:5px 0;
+}
+#showAnswers{
+   background:#17a2b8; 
+   color:#fff; 
+}
+#showAnswers:hover{
+   background:#138496;
+}
+#retry{
+   background:#ffc107; 
+   color:#fff;
+}
+#retry:hover{
+   background:#e0a800;
+}
+.overlay{
+   position:fixed; 
+   top:0; 
+   left:0; 
+   width:100%; 
+   height:100%; 
+   background:rgba(0,0,0,.5); 
+   display:none; 
+   z-index:10;}
+.modal{
+   position:fixed;  
+   background:#fff; padding:25px 20px; 
+   border-radius:12px; 
+   min-width:280px; 
+   box-shadow:0 6px 20px rgba(0,0,0,.2); 
+   display:none; 
+   z-index:11; 
+   text-align:center;
+}
+.modal h3{
+   margin-bottom:15px; 
+   color:#007BFF;
+}
+.modal ul{
+   text-align:left; 
+   margin-bottom:15px;
+}
+@media (max-width: 500px){
+  .card, .stats {width:90%;}
+}
+@media (max-width: 350px){
+  body {padding:20px 10px;}
+  #word {font-size:1.7rem;}
+  #input, button {font-size:.9rem; 
+   padding:8px;}
+}

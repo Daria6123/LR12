@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Language learning</title>
+	<link rel="stylesheet" href="style.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+  <div class="card">
+    <h2 id="word">...</h2>
+    <input type="text" id="input" placeholder="Ваш переклад">
+    <button id="check">Перевірити</button>
+    <p id="progress">0/0</p>
+    <select id="difficulty">
+      <option value="beginner">Початковий</option>
+      <option value="medium">Середній</option>
+      <option value="advanced">Високий</option>
+    </select>
+  </div>
+
+  <div class="stats">
+    <p>Вірно: <span id="correct">0</span></p>
+    <p>Невірно: <span id="wrong">0</span></p>
+    <button id="showAnswers" style="display:none;">Показати відповіді</button>
+    <button id="retry">Спробувати ще раз</button>
+  </div>
+
+  <div class="overlay"></div>
+  <div class="modal" id="answersModal">
+    <h3>Правильні переклади</h3>
+    <ul id="answers"></ul>
+    <button class="close">Закрити</button>
+  </div>
+
+  <div class="modal" id="resultModal">
+    <h3>Ваш рівень знань</h3>
+    <p id="levelText"></p>
+    <button class="close">Закрити</button>
+  </div>
+</body>
+</html>
+</body>
+</html>
